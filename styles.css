@@ -1,0 +1,42 @@
+/*
+ * Custom CSS untuk Carousel Galeri Kegiatan
+ * File ini dipisahkan dari HTML untuk kemudahan manajemen
+ */
+
+.hero-overlay {
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(2px);
+}
+
+.carousel-container {
+    overflow: hidden;
+    position: relative;
+}
+.carousel-slide {
+    display: flex;
+    /* Transisi untuk pergerakan halus */
+    transition: transform 0.5s ease-in-out;
+}
+.carousel-item {
+    /* Set default ke 100% (1 item per view) */
+    flex: 0 0 100%; 
+    padding: 0 8px;
+    box-sizing: border-box;
+}
+
+/* Responsif untuk 2 item per slide pada layar MD */
+@media (min-width: 768px) {
+    .carousel-item {
+        flex: 0 0 50%;
+    }
+}
+/* Responsif untuk 4 item per slide pada layar LG */
+@media (min-width: 1024px) {
+    .carousel-item {
+        flex: 0 0 25%;
+    }
+}
+/* Menyembunyikan tombol navigasi manual */
+.carousel-button {
+    display: none !important;
+}
